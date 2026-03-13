@@ -1,0 +1,11 @@
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\bin\Debug\net8.0\GeometryShape_Batuhtin.deps.json
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\bin\Debug\net8.0\GeometryShape_Batuhtin.dll
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\bin\Debug\net8.0\GeometryShape_Batuhtin.pdb
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.AssemblyInfoInputs.cache
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.AssemblyInfo.cs
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.dll
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\refint\GeometryShape_Batuhtin.dll
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\GeometryShape_Batuhtin.pdb
+C:\Users\st310-02\Desktop\GeometryShape\GeometryShape_Batuhtin\obj\Debug\net8.0\ref\GeometryShape_Batuhtin.dll
